@@ -149,15 +149,32 @@ Always learning, building, breaking things, and getting better. 🚀
 
 ---
 
+
 ## Open Source
 
 <div align="center">
   <a href="https://github.com/deepset-ai/haystack/pull/13755">
     <img src="https://img.shields.io/badge/HAYSTACK-MERGED%20PR%20%2313755-238636?style=for-the-badge&logo=github&logoColor=white" alt="Haystack merged PR 13755"/>
   </a>
+
   <p><strong>Haystack · deepset</strong></p>
-  <p>Fixed unintended mutation in <code>InMemoryDocumentStore.update_by_filter</code> and added a regression test.</p>
-  <a href="https://github.com/deepset-ai/haystack/pull/13755">READ THE CONTRIBUTION ↗</a>
+
+  <p>
+    Fixed unintended metadata mutation in
+    <code>InMemoryDocumentStore.update_by_filter()</code>
+    using <code>dataclasses.replace()</code>, preserving original
+    Document objects and isolation across shared document stores.
+  </p>
+
+  <p>
+    Added regression tests for document isolation and metadata
+    consistency. Validated with 421 tests passed, 8 skipped,
+    and formatting checks.
+  </p>
+
+  <a href="https://github.com/deepset-ai/haystack/pull/13755">
+    READ THE CONTRIBUTION ↗
+  </a>
 </div>
 
 ---
