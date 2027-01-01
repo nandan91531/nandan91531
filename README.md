@@ -237,9 +237,9 @@ Bangalore Institute of Technology
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nandan91531/nandan91531/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nandan91531/nandan91531/output/github-snake.svg" />
-    <img width="700" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/nandan91531/nandan91531/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nandan91531/nandan91531/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nandan91531/nandan91531/output/snake.svg" />
+    <img width="700" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/nandan91531/nandan91531/output/snake.svg" />
   </picture>
 
 </div>
